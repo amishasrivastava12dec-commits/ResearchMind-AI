@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Database / local data
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# Uploaded files
+uploads/
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
