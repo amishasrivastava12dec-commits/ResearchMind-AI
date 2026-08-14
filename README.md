@@ -162,8 +162,7 @@ ResearchMind AI combines academic paper retrieval, AI-powered research analysis,
 Amisha Srivastava
 B.Tech Information Technology
 Subhankit Srivastava
-B.Tech Electrical
-
+B.Tech in Electrical
 ## License
 
 This project is developed for academic and educational purposes.
